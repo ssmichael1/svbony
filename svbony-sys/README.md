@@ -9,8 +9,9 @@ crate instead.
 ## SDK Installation
 
 The SVBony Camera SDK is closed-source and **not bundled** with this crate. You
-must download it yourself from [SVBony's download page](https://www.svbony.com/downloads/software-driver)
-and set an environment variable pointing to the SDK root:
+must download it yourself from [SVBony's download page](https://www.svbony.jp/pages/downloads)
+(the Japanese site; under "SDK", pick Windows, Linux or Mac OS) and set an
+environment variable pointing to the SDK root:
 
 ```sh
 export SVBCAMERA_SDK_PATH=/path/to/SVBCameraSDK
@@ -18,6 +19,10 @@ cargo build
 ```
 
 The SDK root is the directory containing `include/` and `lib/`.
+
+The macOS build of the SDK is no longer listed on
+[svbony.com](https://www.svbony.com/downloads/software-driver), which is why the
+link above goes to svbony.jp.
 
 ## Platform Support
 
